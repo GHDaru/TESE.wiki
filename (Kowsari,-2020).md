@@ -1,0 +1,94 @@
+Código Fonte e Documentação do artigo
+
+Fases da Classificação de Texto
+
+![Fases da Classificação de Texto](https://github.com/kk7nc/Text_Classification/blob/master/docs/pic/OverviewTextClassification.png)
+
+Feature Selection
+Dimensionality Reduction
+  cheaper don't performe, 
+Classification
+  Levels --> Document, paragraph, sentence, sub-sentence.
+  Simplest: LR and NBC
+  SVM is the baseline.
+  Conditional Random Fields --> Document Summarization and automatic keyword extraction.
+  Deep Learning --> Model Complextity abstraction and non-linear relationships
+Evaluation
+Applications
+  Filtering, information retrieve, search engine, document organization, knowledge management, recommender systems
+
+Definition: Documents D = {X1, X2, Xn } with s sentences, ws words and lw letters.  Each D is labeled with a class c from K values.
+
+Text and Document Feature Extraction
+  Text Cleaning and Pre-processing
+    Tokenization
+    Stop words
+    Capitalization (US x us, Acronyms problems) lower case.
+    Slangs and Abbreviations (text anomalies) convert to formal
+    Noise Removal punctuation, special characters (important for humans, but poor for algorithms)
+    Spelling Correction (hashing bases, context sensitive spelling, Trie and Damerau-Levenshtein distance bigram)
+    Stemming -> modified word to obtain variant work form using different linguistic processes such affication (addition of affixes for examle) (Plural forms, verb variant)
+    Lemmatization - proccess to obtain lemma (extract suffic for example)
+  Syntatic word representation
+    N-Gram order words.
+    BOW --> Bag of Features or Frequency (BOF) Word count, orderless.  scalability problem.
+      This is good/is this good --> same vector.
+    Syntactic N-Gram
+    Weighted Words
+      Term frequency - count word frequency and weighted by some criteria, log, bin 
+        problem - dominated words.
+        ignore order and words relationship
+      Term Frequency-Inverse Document Frequency
+        W(d,t) = TF(d,t)*log(N/df(t))
+        TF improves RECALL and IDF improves precision.
+        problem words similarity solve with word embedding (similarity and part of speech tagging)
+
+    Word Embedding
+      in BoW airplane and plane are orthogonal.  To solve --> Continous Bag of Words (CBOW) and Skip Gram are based on inner product.
+      WE is a featuring learning.  Map wordsto a N-dimensional vector.  More commun Word2vec, glove and fasttext.
+    Word2Vec
+    Global Vectors for Word Representation (GloVe)
+    Contextualized Word Representations
+    FastText
+    Weighted Words
+    Term frequency
+    Term Frequency-Inverse Document Frequency
+    Comparison of Feature Extraction Techniques
+Dimensionality Reduction
+  Principal Component Analysis (PCA)
+  Linear Discriminant Analysis (LDA)
+  Non-negative Matrix Factorization (NMF)
+  Random Projection
+  Autoencoder
+  T-distributed Stochastic Neighbor Embedding (T-SNE)
+Text Classification Techniques
+  Rocchio classification
+  Boosting and Bagging
+  Boosting
+  Bagging
+  Naive Bayes Classifier
+  K-nearest Neighbor
+  Support Vector Machine (SVM)
+  Decision Tree
+  Random Forest
+  Conditional Random Field (CRF)
+  Deep Learning
+  Deep Neural Networks
+  Recurrent Neural Networks (RNN)
+  Gated Recurrent Unit (GRU)
+  Long Short-Term Memory (LSTM)
+  Convolutional Neural Networks (CNN)
+  Hierarchical Attention Networks
+  Recurrent Convolutional Neural Networks (RCNN)
+  Random Multimodel Deep Learning (RMDL)
+  Hierarchical Deep Learning for Text (HDLTex)
+  Comparison Text Classification Algorithms
+Evaluation
+  F1 Score
+  Matthew correlation coefficient (MCC)
+  Receiver operating characteristics (ROC)
+  Area Under Curve (AUC)
+
+
+
+
