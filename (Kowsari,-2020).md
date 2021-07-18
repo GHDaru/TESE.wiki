@@ -46,17 +46,22 @@ Text and Document Feature Extraction
     Word Embedding
       in BoW airplane and plane are orthogonal.  To solve --> Continous Bag of Words (CBOW) and Skip Gram are based on inner product.
       WE is a featuring learning.  Map wordsto a N-dimensional vector.  More commun Word2vec, glove and fasttext.
-    Word2Vec
-    Global Vectors for Word Representation (GloVe)
-    Contextualized Word Representations
-    FastText
-    Weighted Words
-    Term frequency
-    Term Frequency-Inverse Document Frequency
+      * Word2Vec
+         Use shallow neural network 2 hidden layers.  corpus and context.  maximize arg max pi w e T ( pi c e c(w) p(c| w,theta)).  T text, theta parameter.
+      * Global Vectors for Word Representation (GloVe), word 2 vec pre trained on some big datas
+      * FastText
+        map word to BoL bag of letters based on ngrams.  Created from wiki more than 294 languagens.
+      * Contextualized Word Representations
+        context2vec, use bidirectional LSTM
+
     Comparison of Feature Extraction Techniques
 Dimensionality Reduction
   Principal Component Analysis (PCA)
+    identify a subspace in which daa is approximately lies.  Preserve as much variability.  
+  Kernel PCA 
+  Independent Components Analysis ICA
   Linear Discriminant Analysis (LDA)
+  
   Non-negative Matrix Factorization (NMF)
   Random Projection
   Autoencoder
