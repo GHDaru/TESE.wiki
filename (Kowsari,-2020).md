@@ -20,6 +20,8 @@ Código Fonte e Documentação do artigo
   Filtering, information retrieve, search engine, document organization, knowledge management, recommender systems
 
 ## Definition: Documents D = {X1, X2, Xn } with s sentences, ws words and lw letters.  Each D is labeled with a class c from K values.
+![Document](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.urw.com%2FNEWS%2Fall-documents&psig=AOvVaw0AJ5BWbilP-rUDO0zcDacp&ust=1626961117092000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIDtrrSk9PECFQAAAAAdAAAAABAD)
+
 
 # Text and Document Feature Extraction
 ## Text Cleaning and Pre-processing
