@@ -4,7 +4,7 @@ Sumário
 
 Artigos e Livros
 Kowsari, 2020.  A Text Classification: A Survey
-Yoon, 2006.  An effective procedure for constructing a hierarchical text classification system
+[Hierarchical Text classification](https://sci-hub.do/10.1002/asi.20281)
 
 ### Fontes para avaliar
 #Apostila IGTI
