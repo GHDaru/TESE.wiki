@@ -21,19 +21,16 @@ Código Fonte e Documentação do artigo
 
 # Text and Document Feature Extraction
 ## Text Cleaning and Pre-processing
-### Tokenization
-### Stop words
-### Capitalization
- (US x us, Acronyms problems) lower case.
-### Slangs and Abbreviations 
-(text anomalies) convert to formal
-### Noise Removal 
-punctuation, special characters (important for humans, but poor for algorithms)
-### Spelling Correction 
-(hashing bases, context sensitive spelling, Trie and Damerau-Levenshtein distance bigram)
-### Stemming 
-modified word to obtain variant work form using different linguistic processes such affication (addition of affixes for examle) (Plural forms, verb variant)
-### Lemmatization - proccess to obtain lemma (extract suffic for example)
+| Tool | Description | Example |
+|---|---|---|
+| Tokenization | Break sentence to words. | This is good ploce to work 4U! -->  (This, is, good, ploce, to, work, 4U, !) |
+| Stop Words | Words without relevance or with high frequency.  They are removed from sentence. | (This, is, good, ploce, work, , 4U, !) |
+| Capitalization | The word is the same, but write in different form.  Convert to lower. Sometimes is necessary (US,us) | (this, is, good, ploce, work, 4u, !) |
+| Slangs and abbreviation | Text anomalies, convert to formal | (this, is, good, ploce, work, for, you, !) for is stop word. (this, is, good, ploce, work, you, !) |
+| Noise Removal | Punctuations, special characters (important for humans, poor for algorithms) | (this, is, good, ploce, work, you) |
+| Spelling Correction | (hashing bases, context sensitive spelling, Trie and Damerau-Levenshtein distance bigram) | (this, is, good, place, work, you) |
+| Stemming | modified word to obtain variant work form using different linguistic processes such affication (addition of affixes for examle) (Plural forms, verb variant) | works --> work |
+| Lemmatization | proccess to obtain lemma (extract suffic for example) | study --> stud |
 ## Syntatic word representation
 ### N-Gram order words.
 ### BOW 
