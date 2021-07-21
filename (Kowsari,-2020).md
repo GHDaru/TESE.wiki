@@ -1,5 +1,7 @@
 Código Fonte e Documentação do artigo
 
+[Fonte Git](https://github.com/kk7nc/Text_Classification)
+
 # Fases da Classificação de Texto
 
 ![Fases da Classificação de Texto](https://github.com/kk7nc/Text_Classification/blob/master/docs/pic/OverviewTextClassification.png)
