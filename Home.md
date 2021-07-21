@@ -5,6 +5,7 @@ Sumário
 Artigos e Livros
 Kowsari, 2020.  A Text Classification: A Survey
 [Hierarchical Text classification](https://sci-hub.do/10.1002/asi.20281)
+Nello, Cristiane e Shawe, John.  An Introduction to Support Vector Machine.
 
 ### Fontes para avaliar
 #Apostila IGTI
