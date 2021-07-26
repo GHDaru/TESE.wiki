@@ -18,3 +18,4 @@ The problem is build a seuquence of instructions to achieve the desired result.
 Dado um conjunto de pontos ![equation](https://latex.codecogs.com/gif.latex?X\in&space;R^n) e um vetor ![equation](https://latex.codecogs.com/gif.latex?y\in&space;\left&space;\{&space;-1,1&space;\right&space;\}), deseja-se procurar o plano que separa as duas classes.  
 O algoritmo primal somente funciona se o conjunto for separável.  
 O algoritmo dual procura o plano que maximiza a distância entre as classes, minimizando o erro.  
+
