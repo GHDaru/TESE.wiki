@@ -1,3 +1,6 @@
+<script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS_CHTML"></script>
+
 Sumário
 Introdução
 Capítulo 2 e 3 - Representação do espaço de entrada.
@@ -10,6 +13,7 @@ Capítulo 1 - Introdução.
 Supervised Learning.
 Given an input, generate an required output.
 The problem is build a seuquence of instructions to achieve the desired result.
+
 
 #Capítulo 02
 ## Perceptron - Algoritmo Primal
