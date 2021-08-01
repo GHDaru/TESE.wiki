@@ -88,11 +88,15 @@ References
 Olvi Mangasarian 84, 85 e 87  
 Bennert quadratic to pattern recognition  
 
+## Capítulo 06 SVM
+
+
   
 
 # Capítulo 05 Generalization
 
 ### Youtube References  
 link | Observation
-
+https://www.youtube.com/watch?v=_PwhiWxHK8o | Introdução MitOpenCourseware
+https://www.youtube.com/watch?v=Qc5IyLW_hns | StatQuest
 
