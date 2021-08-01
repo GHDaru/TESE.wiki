@@ -92,3 +92,7 @@ Bennert quadratic to pattern recognition
 
 # Capítulo 05 Generalization
 
+### Youtube References  
+link | Observation
+
+
